@@ -1,4 +1,5 @@
 name: publish
+run-name: Publish ${{ inputs.source_ref }}
 
 on:
   workflow_dispatch:
